@@ -8,7 +8,7 @@ xmltodict==0.13.0
 spyne==2.13.15
 six==1.16.0
 lxml==4.9.3
-requests==2.31.0
+requests==2.32.4
 zeep==4.2.1
 graphqlclient==0.2.4
 gql==3.4.1
